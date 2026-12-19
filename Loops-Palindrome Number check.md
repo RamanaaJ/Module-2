@@ -35,10 +35,10 @@ else:
 ```
 
 ## Sample Output
-
+```
 Enter a number: 121
 121 is a palindrome.
-
+```
 ## Result
 
 Thus, the Python program to check whether a given number is a palindrome using a while loop was written, executed, and verified successfully.
