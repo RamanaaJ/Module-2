@@ -24,11 +24,11 @@ result(num1, num2)
 ```
 
 ## Sample Output
-
+```
 Enter first number: 10
 Enter second number: 3
 1
-
+```
 ## Result
 
 Thus, the Python program using a function to compute and print the modulo of two numbers was written, executed, and verified successfully.
