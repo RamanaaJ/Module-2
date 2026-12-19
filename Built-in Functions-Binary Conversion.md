@@ -18,9 +18,9 @@ print(bin(a))
 ```
 
 ## Sample Output
-
+```
 0b10000
-
+```
 ## Result
 
 Thus, the Python program to convert the number 16 into its binary representation using the built-in bin() function was written, executed, and verified successfully.
