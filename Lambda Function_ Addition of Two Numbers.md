@@ -21,11 +21,11 @@ print(f(num1, num2))
 ```
 
 ## Sample Output
-
+```
 Enter first number: 5
 Enter second number: 7
 12
-
+```
 ## Result
 
 Thus, the Python program using a lambda function to add two numbers was written, executed, and verified successfully.
